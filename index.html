@@ -13,8 +13,10 @@
   <title>John Pelan | Electrical Engineering Portfolio</title>
 
   <!-- Version number forces browser to reload updated CSS -->
-  <link rel="stylesheet" href="style.css?v=4" />
-</head>
+  <link rel="stylesheet" href="style.css?v=5" />
+<style>
+.academic-section{padding:64px 0}.academic-item{padding:24px 0;border-top:1px solid var(--border)}.academic-item:last-child{border-bottom:1px solid var(--border)}.academic-item h3{font-size:1.18rem;line-height:1.4;margin-bottom:8px}.academic-item p{color:var(--text-medium);margin-bottom:8px}.academic-item .academic-meta{color:var(--forest-green);font-size:.95rem;font-weight:600}.academic-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px}.academic-links a{color:var(--forest-green);font-weight:700;text-underline-offset:3px}.nav-links{gap:18px;flex-wrap:wrap;justify-content:flex-end}@media(max-width:900px){.navbar{flex-wrap:wrap;gap:10px;padding:14px 0}.nav-links{gap:8px 16px}html{scroll-padding-top:150px}}@media(max-width:720px){.nav-links{justify-content:center}.academic-section{padding:48px 0}}
+</style></head>
 
 <body>
 
@@ -30,9 +32,11 @@
       </a>
 
       <div class="nav-links">
-        <a href="#intro">Intro</a>
-        <a href="#projects">Projects &amp; Research</a>
-        <a href="#work">Work</a>
+        <a href="#intro">About</a>
+        <a href="#projects">Research &amp; Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#presentations">Presentations</a>
+        <a href="#work">Experience</a>
         <a href="#skills">Skills</a>
       </div>
 
@@ -142,7 +146,7 @@
         </p>
 
         <h2>
-          Projects &amp; Research
+          Research &amp; Projects
         </h2>
 
       </div>
@@ -156,6 +160,68 @@
              PIEZORESISTIVE LEAP HAND SENSOR
         ================================================== -->
         <article class="project-card">
+
+          <div class="photodiode-image-wrapper">
+
+            <img
+              class="photodiode-image"
+              src="images/photodiode-tactile-sensor.jpg"
+              alt="Photodiode-based tactile sensing array"
+            />
+
+          </div>
+
+          <div class="project-card-content">
+
+            <p class="project-type">
+              Open-Source Research · Optical Sensing
+            </p>
+
+            <h3>
+              LuxTac — Optical Tactile Sensing
+            </h3>
+
+            <p>
+              An open-source flexible optical taxel array for distributed normal and shear force sensing and tactile robot learning. My contributions focus on sensor electronics, flexible PCB design, embedded readout, and experimental characterization.
+            </p>
+
+            <div class="project-link"><a href="https://luxtac.github.io/">Project website</a> · <a href="https://arxiv.org/abs/2611.23575">Paper</a></div>
+
+          </div>
+
+        </article>
+
+<article class="project-card">
+
+          <img
+            class="project-image"
+            src="images/capacitive-force-sensing.jpg"
+            alt="Capacitive normal and shear force sensing system"
+          />
+
+          <div class="project-card-content">
+
+            <p class="project-type">
+              Research · Capacitive Sensing
+            </p>
+
+            <h3>
+              TacSkin — Capacitive Tactile Sensing
+            </h3>
+
+            <p>
+              A capacitive tactile sensing platform utilizing Infineon PSoC CapSense technology for normal and shear force estimation, custom electrode design, embedded acquisition, and experimental calibration.
+            </p>
+
+            <span class="project-link coming-soon">
+              Project document coming soon
+            </span>
+
+          </div>
+
+        </article>
+
+<article class="project-card">
 
           <img
             class="project-image"
@@ -174,74 +240,16 @@
             </h3>
 
             <p>
-              A tactile sensing system designed to measure normal and shear
-              forces for robotic-hand applications using piezoresistive
-              materials, custom electronics, embedded data collection, and
-              visualization software.
+              Flexible piezoresistive tactile arrays for robotic and wearable interfaces, using custom electrode geometries, multiplexed readout, and real-time spatial pressure visualization.
             </p>
 
-            <span class="project-link coming-soon">
-              Project document coming soon
-            </span>
+            <a class="project-link" href="#presentations">Research presentation</a>
 
           </div>
 
         </article>
 
-
-
-        <!-- =================================================
-             PROJECT 2
-             PHOTODIODE TACTILE SENSOR
-
-             IMPORTANT:
-             This image does NOT use "project-image".
-             It has its own sizing behavior because the PCB
-             screenshot is much wider than the other images.
-        ================================================== -->
-        <article class="project-card">
-
-          <div class="photodiode-image-wrapper">
-
-            <img
-              class="photodiode-image"
-              src="images/photodiode-tactile-sensor.jpg"
-              alt="Photodiode-based tactile sensing array"
-            />
-
-          </div>
-
-          <div class="project-card-content">
-
-            <p class="project-type">
-              Research · Optical Sensing
-            </p>
-
-            <h3>
-              Photodiode-Based Tactile Sensing Array
-            </h3>
-
-            <p>
-              An optical tactile sensing system under development that uses
-              a photodiode array and custom electronics to measure spatial
-              changes caused by physical contact and deformation.
-            </p>
-
-            <span class="project-link coming-soon">
-              Project document coming soon
-            </span>
-
-          </div>
-
-        </article>
-
-
-
-        <!-- =================================================
-             PROJECT 3
-             EGOTAC
-        ================================================== -->
-        <article class="project-card">
+<article class="project-card">
 
           <img
             class="project-image"
@@ -273,52 +281,7 @@
 
         </article>
 
-
-
-        <!-- =================================================
-             PROJECT 4
-             CAPACITIVE TACTILE SENSOR
-        ================================================== -->
-        <article class="project-card">
-
-          <img
-            class="project-image"
-            src="images/capacitive-force-sensing.jpg"
-            alt="Capacitive normal and shear force sensing system"
-          />
-
-          <div class="project-card-content">
-
-            <p class="project-type">
-              Research · Capacitive Sensing
-            </p>
-
-            <h3>
-              Capacitive Normal and Shear Force Sensing System
-            </h3>
-
-            <p>
-              A capacitive tactile sensing platform under development for
-              measuring normal and shear forces using custom electrode
-              structures, switching hardware, embedded control, and real-time
-              visualization.
-            </p>
-
-            <span class="project-link coming-soon">
-              Project document coming soon
-            </span>
-
-          </div>
-
-        </article>
-
-
-
-        <!-- =================================================
-             PROJECT 5
-             TACTILE FEEDBACK VISUALIZATION ARRAY
-        ================================================== -->
-        <article class="project-card">
+<article class="project-card">
 
           <img
             class="project-image"
@@ -351,13 +314,7 @@
 
         </article>
 
-
-
-        <!-- =================================================
-             PROJECT 6
-             ESP32 NETWORK
-        ================================================== -->
-        <article class="project-card">
+<article class="project-card">
 
           <img
             class="project-image"
@@ -400,7 +357,9 @@
     <!-- =====================================================
          WORK
     ====================================================== -->
-    <section
+    <section id="publications" class="content-section academic-section"><div class="section-heading"><p class="eyebrow">Scholarly work</p><h2>Publications</h2></div><article class="academic-item"><h3>LuxTac: A Flexible, Scalable, and Open-Source Optical Taxel Array with Distributed Three-Axis Force Sensing for Tactile Robot Learning</h3><p>Md Rakibul Islam Prince, <strong>John Pelan</strong>, Zhiyuan Zhang, Adyaa Khera, Katherine Pesetski, Adeesh Desai, Akimizu Sugiyama, Minwoo Ki, Benjamin Alan Capelle, Temitope Ibrahim Amosa, Zijie Xu, Yihan Huang, Taehun Chung, Long Wang, Wei Li, Shaoting Lin, and Yu She</p><p class="academic-meta">arXiv preprint · November 2026 · arXiv:2611.23575</p><div class="academic-links"><a href="https://arxiv.org/abs/2611.23575">Paper</a><a href="https://arxiv.org/pdf/2611.23575">PDF</a><a href="https://luxtac.github.io/">Project website &amp; code</a></div></article></section>
+<section id="presentations" class="content-section academic-section"><div class="section-heading"><p class="eyebrow">Research communication</p><h2>Talks &amp; Presentations</h2></div><article class="academic-item"><h3>LuxTac: A Flexible, Scalable, and Open-Source Optical Taxel Array with Distributed Three-Axis Force Sensing for Tactile Robot Learning</h3><p class="academic-meta">3rd RISE Event · Purdue University · 2026 · Poster presentation</p><p>Presented our optical tactile sensing platform, flexible electronics, distributed three-axis force sensing, and robotic manipulation results.</p><div class="academic-links"><a href="https://luxtac.github.io/">Project website</a></div></article><article class="academic-item"><h3>Design and Testing of Flexible Piezoresistive Tactile Arrays for Robotic and Wearable Interfaces</h3><p class="academic-meta">2026 Fall Undergraduate Research Expo · Purdue University · Poster presentation</p><p>Presented flexible tactile array prototypes, LEAP Hand electrode geometries, multiplexed readout, and spatial pressure visualization.</p><div class="academic-links"><a href="https://www.purdue.edu/undergrad-research/conferences/fall/index.php">Event website</a></div></article></section>
+<section
       id="work"
       class="content-section work-section"
     >
@@ -411,9 +370,7 @@
           Experience
         </p>
 
-        <h2>
-          Work
-        </h2>
+        <h2>Experience</h2>
 
       </div>
 
